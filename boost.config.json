@@ -1,0 +1,15 @@
+{
+  "controllersFolder": "src/api/controllers",
+  "sourceInjectionPaths": [
+    "src/api/controllers",
+    "src/api/services",
+    "src/api/gateways",
+    "src/api/providers",
+    "src/application/services",
+    "src/infrastructure/repositories",
+    "src/infrastructure/database",
+    "src/domain/services"
+  ],
+  "mockOutputFolder": "src/tests/mocks",
+  "recordDataFolder": "src/tests/mocks/records"
+}
